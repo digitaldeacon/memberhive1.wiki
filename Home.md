@@ -1,1 +1,1 @@
-Welcome to the memberhive wiki!
+Welcome to the MemberHive wiki!
