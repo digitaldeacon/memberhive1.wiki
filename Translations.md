@@ -1,4 +1,4 @@
-Translations are done over at [OneSky App](http://ebtconline.oneskyapp.com).
+Translations are done at [translate.digital-deacon.org](http://translate.digital-deacon.org).
 
 ## Setting up
 
