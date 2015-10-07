@@ -1,6 +1,6 @@
-# Demo
-## API
+# Deploy
 
-`forever start api/demo/server/server.js` start demo api server
+We are using [hives](https://github.com/digitaldeacon/hives) to manage the instances on the server.
 
-`forever stop api/demo/server/server.js` stop demo api server
+The deploy itself is done via travis-ci, when all test pass, then the master branch is pushed to the server farm and all hives are updated. This may take some minutes.
+
