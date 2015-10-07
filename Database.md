@@ -32,3 +32,5 @@ We are using [LoopBack](https://docs.strongloop.com/display/public/LB/LoopBack) 
 #### Exposed API
 ![Exposed API by Person](http://i.imgur.com/sa98368.png)
 ![Exposed API by Notes](http://i.imgur.com/gd244un.png)
+
+[API of lbServices](http://client-docs.memberhive.com/#/api/lbServices.Person.notes)
