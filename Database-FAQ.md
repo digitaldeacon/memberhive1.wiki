@@ -22,11 +22,11 @@ We are using [LoopBack](https://docs.strongloop.com/display/public/LB/LoopBack) 
 ```json
 # person.json
 "relations": {
-    "groups": {
+    "notes": {
       "type": "hasMany",
-      "model": "Group",
-      "polymorphic": "groupable"
-    }
+      "model": "Note",
+      "polymorphic": "notable"
+    },
 }
 ```
 #### Exposed API
