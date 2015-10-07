@@ -11,8 +11,9 @@ We are using [LoopBack](https://docs.strongloop.com/display/public/LB/LoopBack) 
 ### Belongs To
 Example:
 
-note.json
+
 ```json
+# note.json
 "relations": {
     "notable": {
       "type": "belongsTo",
@@ -20,9 +21,8 @@ note.json
     }
 }
 ```
-
-person.json
 ```json
+# person.json
 "relations": {
     "groups": {
       "type": "hasMany",
