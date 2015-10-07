@@ -5,3 +5,28 @@ We are using [LoopBack](https://docs.strongloop.com/display/public/LB/LoopBack) 
 * The list of the exposed models is in `/server/model-config.json`.
 
 # Relations
+
+## Polymorphic
+
+### Belongs To
+Example:
+
+note.json
+```json
+"relations": {
+    "notable": {
+      "type": "belongsTo",
+      "polymorphic": true
+    }
+}```
+
+person.json
+```json
+"relations": {
+    "groups": {
+      "type": "hasMany",
+      "model": "Group",
+      "polymorphic": "groupable"
+    }
+}```
+
