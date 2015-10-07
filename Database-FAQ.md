@@ -30,6 +30,5 @@ We are using [LoopBack](https://docs.strongloop.com/display/public/LB/LoopBack) 
 }
 ```
 #### Exposed API
-![Exposed API By Person](http://i.imgur.com/sa98368.png)
-
-
+![Exposed API by Person](http://i.imgur.com/sa98368.png)
+![Exposed API by Notes](http://i.imgur.com/gd244un.png)
