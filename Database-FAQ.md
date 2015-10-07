@@ -18,7 +18,8 @@ note.json
       "type": "belongsTo",
       "polymorphic": true
     }
-}```
+}
+```
 
 person.json
 ```json
@@ -28,5 +29,6 @@ person.json
       "model": "Group",
       "polymorphic": "groupable"
     }
-}```
+}
+```
 
