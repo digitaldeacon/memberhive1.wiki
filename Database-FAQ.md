@@ -9,9 +9,7 @@ We are using [LoopBack](https://docs.strongloop.com/display/public/LB/LoopBack) 
 ## Polymorphic
 
 ### Belongs To
-Example:
-
-
+#### Example:
 ```json
 # note.json
 "relations": {
@@ -31,4 +29,7 @@ Example:
     }
 }
 ```
+#### Exposed API
+![Exposed API By Person](http://i.imgur.com/sa98368.png)
+
 
