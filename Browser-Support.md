@@ -5,6 +5,7 @@ We expect support in the browser for
  + [flexbox](http://caniuse.com/#feat=flexbox)
  + [FileReader](http://caniuse.com/#feat=filereader)
  + [Svg](http://caniuse.com/#search=svg)
+ + [Baser64](http://caniuse.com/#search=atob)
 
 Optional but recommended:
   + [Http2](http://caniuse.com/#search=http2)
